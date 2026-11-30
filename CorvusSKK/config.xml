@@ -260,7 +260,7 @@
       <row ro="ro" hi="ろ" ka="ロ" an="ﾛ" so="0" />
       <row ro="wa" hi="わ" ka="ワ" an="ﾜ" so="0" />
       <row ro="wo" hi="を" ka="ヲ" an="ｦ" so="0" />
-      <row ro="ww" hi="を" ka="ヲ" an="ｦ" so="0" />
+      <row ro="wl" hi="を" ka="ヲ" an="ｦ" so="0" />
       <row ro="wp" hi="を" ka="ヲ" an="ｦ" so="0" />
       <row ro="ye" hi="いぇ" ka="イェ" an="ｲｪ" so="0" />
       <row ro="wi" hi="うぃ" ka="ウィ" an="ｳｨ" so="0" />
