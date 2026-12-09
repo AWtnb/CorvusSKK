@@ -125,23 +125,23 @@
     </list>
   </section>
   <section name="keymap">
-    <key name="kana" value="q|\ci" />
-    <key name="convchar" value="\co" />
-    <key name="jlatin" value="Q" />
+    <key name="kana" value="\ci" />
+    <key name="convchar" value="" />
+    <key name="jlatin" value="" />
     <key name="ascii" value="L" />
     <key name="jmode" value="" />
     <key name="abbrev" value="/" />
     <key name="affix" value="&lt;|>" />
     <key name="nextcand" value="" />
     <key name="prevcand" value="" />
-    <key name="purgedic" value="X|\cd" />
+    <key name="purgedic" value="\cd" />
     <key name="nextcomp" value="" />
     <key name="prevcomp" value="" />
     <key name="compcand" value="\cn" />
     <key name="hint" value="\cs" />
     <key name="convpoint" value="" />
     <key name="direct" value="[0-9]" />
-    <key name="enter" value="\cj|\cm" />
+    <key name="enter" value="\cj" />
     <key name="cancel" value="\cg|\cz" />
     <key name="back" value="\ch" />
     <key name="delete" value="" />
@@ -156,7 +156,7 @@
   <section name="vkeymap">
     <key name="kana" value="\x76" />
     <key name="convchar" value="\x77" />
-    <key name="jlatin" value="" />
+    <key name="jlatin" value="S\x77" />
     <key name="ascii" value="" />
     <key name="jmode" value="C\x4A" />
     <key name="abbrev" value="\x1C" />
