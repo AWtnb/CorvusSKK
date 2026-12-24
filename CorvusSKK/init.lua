@@ -3089,20 +3089,6 @@ function lua_skk_add(okuriari, key, candidate, annotation, okuri)
 			crvmgr.add(okuriari, low, key, annotation, okuri)
 			crvmgr.add(okuriari, low, candidate, annotation, okuri)
 		end
-
-		-- アルファベットでカタカナに辞書登録したとき、その逆も登録する
-		-- 例：`april` で `エイプリル` と変換できるよう辞書登録したとき、 `$えいぷりる` で `april` `April` `APRIL` と変換できるようにする
-		if is_all_katakana_bytes(candidate) then
-			local hira = katakana_to_hiragana(candidate)
-			local hira_key = "$" .. hira
-			local upp = string.upper(key)
-			crvmgr.add(okuriari, hira_key, upp, annotation, okuri)
-			local cap = string.upper(string.sub(key, 1, 1)) .. string.sub(key, 2)
-			crvmgr.add(okuriari, hira_key, cap, annotation, okuri)
-			local low = string.lower(key)
-			crvmgr.add(okuriari, hira_key, low, annotation, okuri)
-			crvmgr.add(okuriari, hira_key, key, annotation, okuri)
-		end
 	end
 
 	-- 辞書登録
