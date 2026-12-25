@@ -814,6 +814,7 @@
       <row ro="mte" hi="めて" ka="メテ" an="ﾒﾃ" so="0" />
       <row ro="n," hi="に、" ka="ニ、" an="ﾆ､" so="0" />
       <row ro="n." hi="ね。" ka="ネ。" an="ﾈ｡" so="0" />
+      <row ro="nla" hi="なら" ka="ナリ" an="ﾅﾘ" so="0" />
       <row ro="nli" hi="なり" ka="ナリ" an="ﾅﾘ" so="0" />
       <row ro="nlu" hi="なる" ka="ナル" an="ﾅﾙ" so="0" />
       <row ro="r," hi="り、" ka="リ、" an="ﾘ､" so="0" />
@@ -857,9 +858,8 @@
       <row ro="tkr" hi="ところ" ka="トコロ" an="ﾄｺﾛ" so="0" />
       <row ro="tkt" hi="ついて" ka="ツイテ" an="ﾂｲﾃ" so="0" />
       <row ro="tma" hi="いたしま" ka="イタシマ" an="ｲﾀｼﾏ" so="0" />
+      <row ro="tme" hi="ため" ka="タメ" an="ﾀﾒ" so="0" />
       <row ro="tnk" hi="とのこと" ka="トノコト" an="ﾄﾉｺﾄ" so="0" />
-      <row ro="tnli" hi="となり" ka="トナリ" an="ﾄﾅﾘ" so="0" />
-      <row ro="tnlu" hi="となる" ka="トナル" an="ﾄﾅﾙ" so="0" />
       <row ro="tra" hi="たら" ka="タラ" an="ﾀﾗ" so="0" />
       <row ro="w," hi="を、" ka="ヲ、" an="ｦ､" so="0" />
       <row ro="y," hi="や、" ka="ヤ、" an="ﾔ､" so="0" />
